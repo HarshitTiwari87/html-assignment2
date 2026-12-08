@@ -1,0 +1,129 @@
+<!--
+  Section Name : BCA AIDS - Sec B
+  Project Name : Personal Portfolio Website
+  Page Name    : index.html (Home)
+  Author       : Harshit Tiwari (Roll No. 2601060188)
+  Assignment   : Web Dev I - Lab Assignment 2 (Personal Portfolio, CSS Core)
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Harshit Tiwari, BCA student.">
+    <title>Harshit Tiwari | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <a href="#main-content">Skip to main content</a>
+
+    <header id="top">
+      <h1>Harshit Tiwari</h1>
+      <p>BCA (AIDS) Student | Aspiring Web Developer</p>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+
+      <section id="hero">
+        <h2>Welcome to My Portfolio</h2>
+        <p>Hi, I am Harshit. I enjoy building clean, accessible web pages and learning new technologies. Scroll down to know more about me and my work.</p>
+        <p><a class="btn" href="#contact">Get in touch</a></p>
+      </section>
+
+      <hr>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <img class="profile-img" src="images/profile.svg" alt="Profile picture of Harshit Tiwari" width="200" height="200">
+        <p>I am a first-year BCA student specialising in AI and Data Science (AIDS). I am learning web development, Python and databases, and I like turning ideas into simple, useful projects.</p>
+      </section>
+
+      <hr>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <article class="project-card">
+          <h3>Skillora - Online Learning Website</h3>
+          <p>A responsive landing page built with HTML5 and CSS3.</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Personal Portfolio</h3>
+          <p>A one-page semantic HTML portfolio (this website).</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Student Marks Calculator</h3>
+          <p>A small program that calculates and prints a student's result.</p>
+        </article>
+      </section>
+
+      <hr>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <table class="skills-table">
+          <caption>Technical skills and learning levels</caption>
+          <thead>
+            <tr>
+              <th scope="col">Skill</th>
+              <th scope="col">Category</th>
+              <th scope="col">Learning Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>HTML5</td><td>Web</td><td>Intermediate</td></tr>
+            <tr><td>CSS3</td><td>Web</td><td>Intermediate</td></tr>
+            <tr><td>JavaScript</td><td>Web</td><td>Beginner</td></tr>
+            <tr><td>Python</td><td>Programming</td><td>Beginner</td></tr>
+            <tr><td>Git &amp; GitHub</td><td>Tools</td><td>Beginner</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <form action="#" method="post">
+          <table class="form-table">
+            <tr>
+              <th scope="row"><label for="name">Name:</label></th>
+              <td><input type="text" id="name" name="name" placeholder="Enter your full name" required></td>
+            </tr>
+            <tr>
+              <th scope="row"><label for="email">Email:</label></th>
+              <td><input type="email" id="email" name="email" placeholder="you@example.com" required></td>
+            </tr>
+            <tr>
+              <th scope="row"><label for="message">Message:</label></th>
+              <td><textarea id="message" name="message" rows="4" placeholder="Write your message here" required></textarea></td>
+            </tr>
+            <tr>
+              <td colspan="2" class="form-actions"><button type="submit">Send Message</button></td>
+            </tr>
+          </table>
+        </form>
+      </section>
+
+    </main>
+
+    <a class="back-to-top" href="#top">&#8593; Back to Top</a>
+
+    <footer>
+      
+      <p>&copy; 2026 Harshit Tiwari | Roll No. 2601060188</p>
+    </footer>
+  </body>
+</html>
